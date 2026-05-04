@@ -1,0 +1,90 @@
+{
+  
+  "Gryffindor": {
+    "descripcion": "Valentía, coraje y determinación.",
+    "valores": ["valentía", "honor", "determinación", "heroísmo", "audacia"],
+    "curiosidades": [
+      "Su animal es el león.",
+      "Su fundador es Godric Gryffindor.",
+      "Harry Potter pertenece a esta casa.",
+      "La espada de Gryffindor aparece solo ante los dignos.",
+      "Su sala común está en la torre más alta del castillo."
+    ],
+    "hechos_raros": [
+      "Muchos de sus alumnos tienden a romper normas constantemente.",
+      "Es la casa con más puntos perdidos por castigos.",
+      "Sus miembros suelen tener alta resistencia al miedo."
+    ],
+    "virtudes": [
+      "coraje extremo en situaciones peligrosas",
+      "capacidad de liderazgo natural",
+      "lealtad hacia sus amigos"
+    ]
+  },
+
+  "Slytherin": {
+    "descripcion": "Ambición, astucia y determinación.",
+    "valores": ["ambición", "astucia", "liderazgo", "estrategia", "ingenio"],
+    "curiosidades": [
+      "Su animal es la serpiente.",
+      "Salazar Slytherin fue su fundador.",
+      "Su sala común está bajo el lago.",
+      "Solo entran los más ambiciosos.",
+      "El acceso está oculto tras una pared de piedra."
+    ],
+    "hechos_raros": [
+      "Muchos directores de magia oscura han salido de aquí.",
+      "Suelen ser excelentes estrategas en combate.",
+      "Son expertos en manipulación social."
+    ],
+    "virtudes": [
+      "capacidad de planificación a largo plazo",
+      "resistencia a la presión",
+      "gran inteligencia social"
+    ]
+  },
+
+  "Ravenclaw": {
+    "descripcion": "Sabiduría, inteligencia y creatividad.",
+    "valores": ["inteligencia", "sabiduría", "creatividad", "lógica", "curiosidad"],
+    "curiosidades": [
+      "Su animal es el águila.",
+      "Rowena Ravenclaw fue su fundadora.",
+      "Su sala común está en una torre con acertijos.",
+      "Solo entran quienes resuelven acertijos.",
+      "El conocimiento es su mayor tesoro."
+    ],
+    "hechos_raros": [
+      "Muchos de sus alumnos hablan solos pensando en ideas.",
+      "Tienden a obsesionarse con la investigación.",
+      "Prefieren pensar antes de actuar."
+    ],
+    "virtudes": [
+      "capacidad analítica avanzada",
+      "pensamiento crítico",
+      "creatividad en soluciones"
+    ]
+  },
+
+  "Hufflepuff": {
+    "descripcion": "Lealtad, trabajo duro y paciencia.",
+    "valores": ["lealtad", "trabajo duro", "paciencia", "justicia", "humildad"],
+    "curiosidades": [
+      "Su animal es el tejón.",
+      "Helga Hufflepuff fue su fundadora.",
+      "Su sala común está cerca de las cocinas.",
+      "Son la casa más inclusiva.",
+      "Siempre aceptan a cualquiera sin prejuicios."
+    ],
+    "hechos_raros": [
+      "Es la casa con menos conflictos internos.",
+      "Muchos de sus miembros son infravalorados.",
+      "Tienen gran resistencia emocional."
+    ],
+    "virtudes": [
+      "constancia inquebrantable",
+      "empatía elevada",
+      "trabajo en equipo excelente"
+    ]
+  }
+}

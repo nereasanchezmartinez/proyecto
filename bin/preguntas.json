@@ -1,0 +1,253 @@
+[
+  {
+    "pregunta": "¿A qué casa pertenece Harry Potter?",
+    "respuestas": ["Slytherin", "Ravenclaw", "Gryffindor", "Hufflepuff"],
+    "correcta": 2
+  },
+  {
+    "pregunta": "¿Quién interpreta a Harry Potter?",
+    "respuestas": ["Elijah Wood", "Daniel Radcliffe", "Tom Holland", "Rupert Grint"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Cuál es el nombre completo de Hermione?",
+    "respuestas": ["Hermione Jane Granger", "Hermione Lily Granger", "Hermione Luna Granger", "Hermione Molly Granger"],
+    "correcta": 0
+  },
+  {
+    "pregunta": "¿Qué casa representa la ambición?",
+    "respuestas": ["Gryffindor", "Hufflepuff", "Ravenclaw", "Slytherin"],
+    "correcta": 3
+  },
+  {
+    "pregunta": "¿Cuál es el hechizo para desarmar?",
+    "respuestas": ["Expecto Patronum", "Avada Kedavra", "Expelliarmus", "Lumos"],
+    "correcta": 2
+  },
+  {
+    "pregunta": "¿Cómo se llama el mejor amigo de Harry?",
+    "respuestas": ["Draco Malfoy", "Ron Weasley", "Neville Longbottom", "Cedric Diggory"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Qué animal es el Patronus de Harry?",
+    "respuestas": ["Ciervo", "Lobo", "Perro", "Gato"],
+    "correcta": 0
+  },
+  {
+    "pregunta": "¿Cómo se llama el colegio de magia?",
+    "respuestas": ["Durmstrang", "Beauxbatons", "Hogwarts", "Ilvermorny"],
+    "correcta": 2
+  },
+  {
+    "pregunta": "¿Quién es el director de Hogwarts?",
+    "respuestas": ["Snape", "McGonagall", "Dumbledore", "Sirius Black"],
+    "correcta": 2
+  },
+  {
+    "pregunta": "¿Qué criatura es Dobby?",
+    "respuestas": ["Duende", "Elfo doméstico", "Fantasma", "Troll"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Cómo se llama el villano principal?",
+    "respuestas": ["Lucius Malfoy", "Voldemort", "Bellatrix", "Snape"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Qué objeto contiene parte del alma de Voldemort?",
+    "respuestas": ["Varita", "Horrocrux", "Poción", "Escoba"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Qué posición juega Harry en Quidditch?",
+    "respuestas": ["Golpeador", "Buscador", "Guardían", "Cazador"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Cómo se llama el banco mágico?",
+    "respuestas": ["Gringotts", "Wizard Bank", "Gold Vault", "Magic Bank"],
+    "correcta": 0
+  },
+  {
+    "pregunta": "¿Quién mata a Dumbledore?",
+    "respuestas": ["Voldemort", "Draco", "Snape", "Bellatrix"],
+    "correcta": 2
+  },
+  {
+    "pregunta": "¿Qué casa es conocida por la inteligencia?",
+    "respuestas": ["Gryffindor", "Ravenclaw", "Hufflepuff", "Slytherin"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Qué profesor enseña Pociones?",
+    "respuestas": ["Snape", "McGonagall", "Flitwick", "Sprout"],
+    "correcta": 0
+  },
+  {
+    "pregunta": "¿Cómo se llama el mapa mágico?",
+    "respuestas": ["Mapa secreto", "Mapa del merodeador", "Mapa encantado", "Mapa mágico"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Quién es el padrino de Harry?",
+    "respuestas": ["Lupin", "Snape", "Sirius Black", "Hagrid"],
+    "correcta": 2
+  },
+  {
+    "pregunta": "¿Qué criatura cuida Hagrid?",
+    "respuestas": ["Dragón", "Hipogrifo", "Araña", "Todas las anteriores"],
+    "correcta": 3
+  },
+  {
+    "pregunta": "¿Cómo se llama el tren a Hogwarts?",
+    "respuestas": ["Expreso mágico", "Hogwarts Express", "Tren mágico", "Expreso Hogwarts"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Qué plataforma usan los estudiantes?",
+    "respuestas": ["9", "10", "9 y 3/4", "8 y 1/2"],
+    "correcta": 2
+  },
+  {
+    "pregunta": "¿Qué deporte se juega en Hogwarts?",
+    "respuestas": ["Fútbol", "Quidditch", "Baloncesto", "Rugby"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Quién es el director después de Dumbledore?",
+    "respuestas": ["Snape", "McGonagall", "Hagrid", "Flitwick"],
+    "correcta": 0
+  },
+  {
+    "pregunta": "¿Qué hechizo produce luz?",
+    "respuestas": ["Nox", "Lumos", "Expelliarmus", "Alohomora"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Cómo se llama la madre de Harry?",
+    "respuestas": ["Lily", "Molly", "Narcissa", "Bellatrix"],
+    "correcta": 0
+  },
+  {
+    "pregunta": "¿Qué criatura es Buckbeak?",
+    "respuestas": ["Dragón", "Hipogrifo", "Fénix", "Basilisco"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Quién es el enemigo de Harry en Slytherin?",
+    "respuestas": ["Crabbe", "Goyle", "Draco Malfoy", "Lucius"],
+    "correcta": 2
+  },
+  {
+    "pregunta": "¿Qué objeto elige casa en Hogwarts?",
+    "respuestas": ["Varita", "Sombrero seleccionador", "Libro mágico", "Anillo"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Cómo se llama el ave de Dumbledore?",
+    "respuestas": ["Hedwig", "Fawkes", "Errol", "Scabbers"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Quién es el director de Hogwarts durante la mayor parte de la saga?",
+    "respuestas": ["Severus Snape", "Albus Dumbledore", "Minerva McGonagall", "Gilderoy Lockhart"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Qué criatura guarda la Cámara de los Secretos?",
+    "respuestas": ["Troll", "Basilisco", "Dragón", "Acromántula"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Cómo se llama el deporte mágico principal?",
+    "respuestas": ["Quidditch", "Muggleball", "Wizardball", "Flyball"],
+    "correcta": 0
+  },
+  {
+    "pregunta": "¿Qué objeto usa Harry para hablar con Sirius en secreto?",
+    "respuestas": ["Espejo", "Carta encantada", "Fuego mágico", "Pergamino vivo"],
+    "correcta": 0
+  },
+  {
+    "pregunta": "¿Qué casa valora la inteligencia?",
+    "respuestas": ["Gryffindor", "Hufflepuff", "Ravenclaw", "Slytherin"],
+    "correcta": 2
+  },
+  {
+    "pregunta": "¿Quién mata a Dumbledore?",
+    "respuestas": ["Bellatrix", "Snape", "Voldemort", "Draco Malfoy"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Qué animal es Hedwig?",
+    "respuestas": ["Búho", "Lechuza", "Cuervo", "Águila"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Qué hechizo se usa para desarmar?",
+    "respuestas": ["Expelliarmus", "Avada Kedavra", "Lumos", "Stupefy"],
+    "correcta": 0
+  },
+  {
+    "pregunta": "¿Cómo se llama la escuela de magia?",
+    "respuestas": ["Durmstrang", "Beauxbatons", "Hogwarts", "Ilvermorny"],
+    "correcta": 2
+  },
+  {
+    "pregunta": "¿Qué es un horrocrux?",
+    "respuestas": ["Un hechizo", "Un objeto con alma fragmentada", "Un animal mágico", "Una poción"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Quién es el mejor amigo de Harry?",
+    "respuestas": ["Draco", "Ron", "Neville", "Seamus"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Qué criatura es Buckbeak?",
+    "respuestas": ["Hipogrifo", "Dragón", "Grifo", "Thestral"],
+    "correcta": 0
+  },
+  {
+    "pregunta": "¿Qué casa fundó Salazar Slytherin?",
+    "respuestas": ["Gryffindor", "Ravenclaw", "Slytherin", "Hufflepuff"],
+    "correcta": 2
+  },
+  {
+    "pregunta": "¿Qué objeto permite hacerse invisible?",
+    "respuestas": ["Varita", "Capa de invisibilidad", "Espejo", "Anillo mágico"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Quién es el guardabosques de Hogwarts?",
+    "respuestas": ["Hagrid", "Snape", "Filch", "Slughorn"],
+    "correcta": 0
+  },
+  
+  {
+    "pregunta": "¿Qué hechizo crea luz en la varita?",
+    "respuestas": ["Lumos", "Nox", "Accio", "Alohomora"],
+    "correcta": 0
+  },
+  {
+    "pregunta": "¿Qué criatura es Dobby?",
+    "respuestas": ["Elfo doméstico", "Troll", "Goblin", "Hombre lobo"],
+    "correcta": 0
+  },
+  {
+    "pregunta": "¿Qué usa Hermione para ir a varias clases a la vez?",
+    "respuestas": ["Giratiempo", "Mapa", "Hechizo duplicador", "Libro encantado"],
+    "correcta": 0
+  },
+  {
+    "pregunta": "¿Qué color representa Gryffindor?",
+    "respuestas": ["Verde", "Rojo", "Azul", "Amarillo"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Quién es el villano principal?",
+    "respuestas": ["Snape", "Voldemort", "Lucius Malfoy", "Grindelwald"],
+    "correcta": 1
+  }
+]
